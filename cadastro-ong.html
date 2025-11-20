@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de ONG</title>
+  <link rel="stylesheet" href="form.css">
+  <link rel="icon" type="image/x-icon" href="image/img-12.ico">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="form-card">
+      <div class="form-header purple">
+        <div class="icon">🏢</div>
+        <div>
+          <h2>Cadastro de ONG</h2>
+          <p>Cadastre sua organização e encontre voluntários</p>
+        </div>
+      </div>
+
+      <form action="cadastro_ong.php" method="POST">
+        <label>Nome da Organização *</label>
+        <input type="text" name="nome_organizacao" placeholder="Nome da sua ONG" required>
+
+        <label>E-mail de Contato *</label>
+        <input type="email" name="email" placeholder="contato@suaong.org.br" required>
+
+        <label>Senha *</label>
+        <input type="password" name="senha" placeholder="Mínimo 6 caracteres" minlength="6" required>
+
+        <label>Sobre a Organização *</label>
+        <textarea name="sobre" placeholder="Descreva a missão, visão e principais atividades da sua ONG..."
+          required></textarea>
+
+        <label>Causa Principal *</label>
+        <select name="causa_principal" required>
+          <option value="">Selecione a causa principal</option>
+          <option>Educação</option>
+          <option>Saúde</option>
+          <option>Meio Ambiente</option>
+          <option>Direitos Humanos</option>
+          <option>Animais</option>
+          <option>Assistência Social</option>
+        </select>
+
+        <label>Localização *</label>
+        <input type="text" name="localizacao" placeholder="Cidade, Estado" required>
+
+        <label>Website (opcional)</label>
+        <input type="url" name="website" placeholder="https://www.suaong.org.br">
+
+        <div class="alert">
+          <strong>Importante:</strong> Ao se cadastrar, você concorda em usar a plataforma de forma ética e responsável,
+          respeitando os voluntários e mantendo informações atualizadas.
+        </div>
+
+        <div class="buttons">
+          <button type="submit" class="btn-primary purple">Criar Conta</button>
+          <a href="login.html" class="btn-secondary">Já tenho conta</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+
+</html>

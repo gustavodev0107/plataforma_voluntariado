@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Plataforma de Voluntariado</title>
+  <link rel="stylesheet" href="form.css">
+  <link rel="icon" type="image/x-icon" href="image/img-12.ico">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="form-card">
+      <div class="form-header">
+        <div class="icon">🔑</div>
+        <div>
+          <h2>Bem-vindo de volta!</h2>
+          <p>Entre com sua conta para continuar</p>
+        </div>
+      </div>
+
+      <form action="login.php" method="POST">
+        <label>E-mail *</label>
+        <input type="email" name="email" placeholder="seu@email.com" required>
+
+        <label>Senha *</label>
+        <input type="password" name="senha" placeholder="Digite sua senha" required>
+
+        <div class="options">
+          <label class="remember">
+            <input type="checkbox" name="lembrar"> Lembrar-me
+          </label>
+          <a href="esqueci-senha.html" class="forgot">Esqueci minha senha</a>
+        </div>
+
+        <div class="buttons">
+          <button type="submit" class="btn-primary">Entrar</button>
+        </div>
+
+        <div class="register-options">
+          <p>Ainda não tem conta?</p>
+          <a href="cadastro-voluntario.html" class="btn-link">Sou Voluntário</a>
+          <a href="cadastro-ong.html" class="btn-link">Sou ONG</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+
+</html>

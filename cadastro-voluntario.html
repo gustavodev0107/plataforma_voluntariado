@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Voluntário</title>
+  <link rel="stylesheet" href="form.css">
+  <link rel="icon" type="image/x-icon" href="image/img-12.ico">
+
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="form-card">
+      <div class="form-header">
+        <div class="icon">👤</div>
+        <div>
+          <h2>Cadastro de Voluntário</h2>
+          <p>Preencha seus dados para começar a ajudar</p>
+        </div>
+      </div>
+
+      <form action="cadastro_voluntario.php" method="POST">
+        <label>Nome Completo *</label>
+        <input type="text" name="nome_completo" placeholder="Seu nome completo" required>
+
+        <label>E-mail *</label>
+        <input type="email" name="email" placeholder="seu@email.com" required>
+
+        <label>Senha *</label>
+        <input type="password" name="senha" placeholder="Mínimo 6 caracteres" minlength="6" required>
+
+        <label>Sobre você</label>
+        <textarea name="sobre" placeholder="Conte um pouco sobre você, suas motivações e experiências..."></textarea>
+
+        <label>Disponibilidade</label>
+        <input type="text" name="disponibilidade" placeholder="Ex: Finais de semana, Quartas à noite, etc.">
+
+        <!-- HABILIDADES -->
+        <label>Habilidades</label>
+        <div class="checkbox-group" id="habilidades-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Educação">
+            <span class="checkmark">✓</span>
+            Educação
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Saúde">
+            <span class="checkmark">✓</span>
+            Saúde
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Tecnologia">
+            <span class="checkmark">✓</span>
+            Tecnologia
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Marketing">
+            <span class="checkmark">✓</span>
+            Marketing
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Design">
+            <span class="checkmark">✓</span>
+            Design
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Administração">
+            <span class="checkmark">✓</span>
+            Administração
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Direito">
+            <span class="checkmark">✓</span>
+            Direito
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Construção">
+            <span class="checkmark">✓</span>
+            Construção
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Culinária">
+            <span class="checkmark">✓</span>
+            Culinária
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="habilidades[]" value="Idiomas">
+            <span class="checkmark">✓</span>
+            Idiomas
+          </label>
+        </div>
+
+        <!-- ÁREAS DE INTERESSE -->
+        <label>Áreas de Interesse</label>
+        <div class="checkbox-group" id="areas-interesse-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Crianças">
+            <span class="checkmark">✓</span>
+            Crianças
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Idosos">
+            <span class="checkmark">✓</span>
+            Idosos
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Meio Ambiente">
+            <span class="checkmark">✓</span>
+            Meio Ambiente
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Animais">
+            <span class="checkmark">✓</span>
+            Animais
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Educação">
+            <span class="checkmark">✓</span>
+            Educação
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Saúde">
+            <span class="checkmark">✓</span>
+            Saúde
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Cultura">
+            <span class="checkmark">✓</span>
+            Cultura
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Esportes">
+            <span class="checkmark">✓</span>
+            Esportes
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Direitos Humanos">
+            <span class="checkmark">✓</span>
+            Direitos Humanos
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="areas_interesse[]" value="Desenvolvimento Comunitário">
+            <span class="checkmark">✓</span>
+            Desenvolvimento Comunitário
+          </label>
+        </div>
+
+        <div class="buttons">
+          <button type="submit" class="btn-primary">Criar Conta</button>
+          <a href="login.html" class="btn-secondary">Já tenho conta</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.checkbox-label').forEach(label => {
+      const checkbox = label.querySelector('input[type="checkbox"]');
+
+      label.addEventListener('click', (e) => {
+        e.preventDefault();
+        checkbox.checked = !checkbox.checked;
+
+        if (checkbox.checked) {
+          label.classList.add('selected');
+        } else {
+          label.classList.remove('selected');
+        }
+      });
+
+      if (checkbox.checked) {
+        label.classList.add('selected');
+      }
+    });
+  </script>
+
+</body>
+
+</html>

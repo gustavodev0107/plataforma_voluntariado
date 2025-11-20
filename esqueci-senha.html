@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recuperar senha - Plataforma de Voluntariado</title>
+  <link rel="stylesheet" href="form.css">
+  <link rel="icon" type="image/x-icon" href="image/img-12.ico">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="form-card">
+      <div class="form-header">
+        <div class="icon">🔒</div>
+        <div>
+          <h2>Recuperar senha</h2>
+          <p>Informe o e-mail da sua conta e enviaremos instruções para redefinir a senha.</p>
+        </div>
+      </div>
+
+      <form id="forgot-form" action="esqueci_senha.php" method="POST">
+        <label>E-mail cadastrado *</label>
+        <input id="email" type="email" name="email" placeholder="seu@email.com" required>
+
+        <p class="hint">Enviaremos um link por e-mail com as instruções para redefinir sua senha.</p>
+
+        <div class="buttons">
+          <button type="submit" class="btn-primary">Enviar instruções</button>
+          <a href="login.html" class="btn-secondary">Voltar ao login</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+
+</html>
